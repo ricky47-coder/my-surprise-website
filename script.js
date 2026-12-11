@@ -11,7 +11,7 @@ function showJoke() {
 function showSweetMessage() {
 
     document.getElementById("message").innerHTML =
-        "Okay, jokes aside... ❤️ You are genuinely special to me. I just wanted to make you smile today. 🥰";
+        "Okay, jokes aside... ❤️ You are genuinely special to me, My Bunny. I hope I always give you reasons to smile. Love, Your Cuddle Bunny. 🐰❤️";
 
     document.getElementById("sweetButton").style.display = "none";
 
