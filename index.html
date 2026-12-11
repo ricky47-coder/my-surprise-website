@@ -1,43 +1,55 @@
 
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-    <title>A Special Surprise ❤️</title>
-
+    <title>For My Bunny ❤️</title>
     <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-<body>
+    <div class="hearts"></div>
 
-    
-<div class="hearts"></div>
+    <div class="container">
 
-<div class="container">
+        <h1>Hey, My Bunny! 🐰❤️</h1>
 
-    <h1>Hey, My Bunny! 🐰❤️</h1>
+        <p>I made something special just for you, Chelsea.</p>
 
-    <p>I have something very important to tell you...</p>
+        <button onclick="showJoke()">Click for a Surprise 😂</button>
 
-    <p>Actually, I've been thinking about this for a while. 👀</p>
+        <h2 id="message"></h2>
 
-    <button onclick="showJoke()">
-        Tell me already! 😂
-    </button>
+        <div id="questionSection" style="display:none;">
+            <h2>Okay Chelsea Veronice... 🥰</h2>
+            <p>Will you be my favourite person forever? ❤️</p>
 
-    <h2 id="message"></h2>
+            <div class="button-area">
+                <button onclick="sayYes()">YES ❤️</button>
 
-    <button id="sweetButton" onclick="showSweetMessage()" style="display:none;">
-        Okay, what's the truth? ❤️
-    </button>
+                <button id="noButton"
+                    onmouseover="moveNoButton()"
+                    ontouchstart="moveNoButton()">
+                    NO 🙈
+                </button>
+            </div>
+        </div>
 
-</div>
+        <div class="personal-section">
+            <h2>Meet My Bunny 🐰❤️</h2>
+            <h3>Chelsea Veronice</h3>
 
+            <p>😴 Professional sleeper</p>
+            <p>🎬 Movie and series lover</p>
+            <p>📱 TikTok queen</p>
+            <p>🐰 Cartoon enthusiast</p>
+
+            <p>And that's what makes you special! ❤️</p>
+        </div>
+
+    </div>
 
     <script src="script.js"></script>
 

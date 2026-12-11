@@ -1,122 +1,119 @@
 
-/* General webpage styling */
 body {
-   background: linear-gradient(135deg, #87ceeb, #4169e1);
-    font-family: Arial, sans-serif;
-    text-align: center;
     margin: 0;
+    padding: 20px;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #ffc0cb, #ff69b4);
     min-height: 100vh;
-
-    display: flex;
-    justify-content: center;
-    align-items: center;
+    text-align: center;
+    overflow-x: hidden;
 }
 
-/* Main content box */
 .container {
     background: white;
-    padding: 40px;
-    border-radius: 20px;
-    width: 80%;
-    max-width: 450px;
-    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+    max-width: 550px;
+    margin: 40px auto;
+    padding: 30px 20px;
+    border-radius: 25px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.15);
+    position: relative;
+    z-index: 2;
 }
 
-/* Main heading */
 h1 {
-    color: #e91e63;
-    font-size: 35px;
+    color: #ff1493;
+    font-size: 30px;
 }
 
-/* Paragraphs */
+h2 {
+    color: #e75480;
+}
+
 p {
     color: #555;
     font-size: 17px;
-    line-height: 1.6;
+    line-height: 1.5;
 }
 
-/* Surprise button */
 button {
-    background: #e91e63;
+    background: #ff1493;
     color: white;
     border: none;
-    padding: 15px 25px;
+    padding: 14px 22px;
     border-radius: 30px;
     font-size: 16px;
     cursor: pointer;
-    transition: 0.3s;
+    margin: 10px;
+    transition: background 0.2s;
 }
 
-/* Button hover effect */
 button:hover {
-    background: #ad1457;
-    transform: scale(1.08);
+    background: #c71585;
 }
 
-/* Surprise message */
-h2 {
-    color: #e91e63;
+.personal-section {
+    margin-top: 30px;
+    padding: 20px;
+    background: #ffe4ef;
+    border-radius: 18px;
+    color: #d63384;
+}
+
+.personal-section h2,
+.personal-section h3 {
+    color: #ff1493;
+}
+
+.button-area {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    min-height: 100px;
+}
+
+#noButton {
+    transition: left 0.15s ease, top 0.15s ease;
+}
+
+#questionSection {
     margin-top: 25px;
 }
 
-/* Floating hearts */
 .hearts {
     position: fixed;
     inset: 0;
     pointer-events: none;
     overflow: hidden;
-    z-index: 0;
+    z-index: 1;
 }
 
 .heart {
     position: absolute;
-    bottom: -50px;
-    animation: floatUp 7s linear infinite;
-    opacity: 0.8;
+    bottom: -30px;
+    font-size: 22px;
+    animation: floatUp 5s linear forwards;
 }
 
 @keyframes floatUp {
-    0% {
-        transform: translateY(0) rotate(0deg);
-        opacity: 0;
-    }
-
-    20% {
+    from {
+        transform: translateY(0);
         opacity: 1;
     }
-
-    100% {
-        transform: translateY(-110vh) rotate(360deg);
+    to {
+        transform: translateY(-110vh);
         opacity: 0;
     }
 }
 
-/* Keep the content above the hearts */
-.container {
-    position: relative;
-    z-index: 1;
-}
-
-/* Button pulse */
-button {
-    animation: pulse 2s infinite;
-}
-
-@keyframes pulse {
-    0%, 100% {
-        transform: scale(1);
+@media (max-width: 480px) {
+    .container {
+        margin: 15px auto;
+        padding: 25px 15px;
     }
 
-    50% {
-        transform: scale(1.05);
+    h1 {
+        font-size: 25px;
     }
-}
-
-#sweetButton {
-    margin-top: 15px;
-    background: #ff4081;
-}
-
-#sweetButton:hover {
-    background: #c2185b;
 }
