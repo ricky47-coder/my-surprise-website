@@ -1,0 +1,122 @@
+
+/* General webpage styling */
+body {
+   background: linear-gradient(135deg, #87ceeb, #4169e1);
+    font-family: Arial, sans-serif;
+    text-align: center;
+    margin: 0;
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main content box */
+.container {
+    background: white;
+    padding: 40px;
+    border-radius: 20px;
+    width: 80%;
+    max-width: 450px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+}
+
+/* Main heading */
+h1 {
+    color: #e91e63;
+    font-size: 35px;
+}
+
+/* Paragraphs */
+p {
+    color: #555;
+    font-size: 17px;
+    line-height: 1.6;
+}
+
+/* Surprise button */
+button {
+    background: #e91e63;
+    color: white;
+    border: none;
+    padding: 15px 25px;
+    border-radius: 30px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* Button hover effect */
+button:hover {
+    background: #ad1457;
+    transform: scale(1.08);
+}
+
+/* Surprise message */
+h2 {
+    color: #e91e63;
+    margin-top: 25px;
+}
+
+/* Floating hearts */
+.hearts {
+    position: fixed;
+    inset: 0;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 0;
+}
+
+.heart {
+    position: absolute;
+    bottom: -50px;
+    animation: floatUp 7s linear infinite;
+    opacity: 0.8;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(0) rotate(0deg);
+        opacity: 0;
+    }
+
+    20% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(-110vh) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* Keep the content above the hearts */
+.container {
+    position: relative;
+    z-index: 1;
+}
+
+/* Button pulse */
+button {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+#sweetButton {
+    margin-top: 15px;
+    background: #ff4081;
+}
+
+#sweetButton:hover {
+    background: #c2185b;
+}
